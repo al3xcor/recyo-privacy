@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Política de privacidad de Recyo (com.recyo.app), aplicación local-first de registro de entrenamiento. Español e inglés.">
+<title>Política de privacidad — Recyo</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --border: #d9d9d6;
+    --accent: #1f4e8c;
+    --code-bg: #eeeeea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141517;
+      --surface: #1c1d20;
+      --text: #f0f0ed;
+      --muted: #a6a8ad;
+      --border: #34363b;
+      --accent: #84b3f4;
+      --code-bg: #26282c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  main, header, footer { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding-top: 32px; padding-bottom: 8px; }
+  h1 { font-size: clamp(1.65rem, 4vw, 2.2rem); line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.45rem; margin-top: 2.2em; padding-bottom: .25em; border-bottom: 2px solid var(--border); }
+  h3 { font-size: 1.12rem; margin-top: 1.7em; }
+  p, li { max-width: 76ch; }
+  ul, ol { padding-left: 1.3em; }
+  li + li { margin-top: .35em; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  .meta li { margin: 0; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 18px 0;
+  }
+  nav { margin: 18px 0 8px; }
+  nav a { margin-right: 14px; font-weight: 600; }
+  a { color: var(--accent); }
+  code {
+    background: var(--code-bg);
+    border-radius: 5px;
+    padding: 1px 5px;
+    font-size: .92em;
+    overflow-wrap: anywhere;
+  }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; background: var(--surface); }
+  th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { font-weight: 650; }
+  section#en { margin-top: 3.5em; padding-top: 1em; border-top: 3px solid var(--border); }
+  footer { color: var(--muted); font-size: .88rem; padding-top: 28px; padding-bottom: 48px; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    main, header, footer { padding: 0 15px; }
+    th, td { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Política de privacidad de Recyo</h1>
+  <ul class="meta">
+    <li><strong>Última actualización:</strong> 14 de diciembre de 2026</li>
+    <li><strong>Aplicación:</strong> Recyo (<code>com.recyo.app</code>) para Android</li>
+    <li><strong>Titular y responsable del tratamiento:</strong> Alejandro Córcoles Roldán (España)</li>
+    <li><strong>Contacto de privacidad:</strong> <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a></li>
+  </ul>
+  <div class="card">Esta política se publica en español y en inglés. En caso de discrepancia entre ambas versiones, prevalece la versión en español.</div>
+  <nav aria-label="Idioma">
+    <a href="#es">Español</a>
+    <a href="#en" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+<section id="es" lang="es">
+  <h2>Español</h2>
+
+  <h3>1. Quién es el responsable y qué es Recyo</h3>
+  <p>Recyo es una aplicación Android de registro y análisis de entrenamiento de fuerza y bienestar, identificada en Google Play con el paquete <code>com.recyo.app</code>. Su titular es <strong>Alejandro Córcoles Roldán</strong>, con domicilio en España y correo de contacto <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a>.</p>
+  <p>Esta política se aplica al uso de la aplicación Recyo y se rige por el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD) y la política de datos de usuario y aplicaciones de salud de Google Play. No se aplica a sitios web, aplicaciones o servicios de terceros que el usuario decida abrir desde su dispositivo (por ejemplo, el navegador o la tienda de aplicaciones), que se rigen por sus propias políticas.</p>
+
+  <h3>2. Privacidad desde el diseño: arquitectura 100 % local y sin conexión</h3>
+  <p>Recyo funciona <strong>íntegramente en el dispositivo</strong>. La aplicación:</p>
+  <ul>
+    <li><strong>No declara el permiso <code>android.permission.INTERNET</code></strong> en su manifiesto. Sin ese permiso, Android impide que la app abra conexiones de red.</li>
+    <li><strong>No dispone de servidores propios</strong> ni utiliza servidores de terceros para recibir, almacenar o procesar los datos del usuario.</li>
+    <li><strong>No crea cuentas</strong> ni exige registro, inicio de sesión o identificación.</li>
+    <li><strong>No incluye SDKs de analítica, publicidad, telemetría ni crash reporting</strong> que envíen información a servidores externos.</li>
+  </ul>
+  <p>Los datos que el usuario introduce se guardan en el almacenamiento privado de la aplicación en su dispositivo (base de datos Room <code>recyo_database</code> y preferencias DataStore). <strong>El titular no recibe, no accede y no puede consultar esos datos.</strong> No hay transferencia de datos al titular ni a terceros por el funcionamiento normal de la app.</p>
+
+  <h3>3. Qué datos se tratan localmente en el dispositivo</h3>
+  <p>Recyo trata únicamente los datos que el usuario introduce o genera al usar la app, y lo hace localmente:</p>
+  <ul>
+    <li><strong>Datos de entrenamiento:</strong> rutinas, días de rutina, ejercicios, sesiones, series (peso, repeticiones, duración, distancia), tipo de serie (trabajo o calentamiento), RIR (repeticiones en reserva), peso corporal y asistencia cuando el usuario los registra, récords personales, planes y su evolución.</li>
+    <li><strong>Datos de bienestar y recuperación (categoría especial de salud):</strong> horas y calidad del sueño, energía, estrés, agujetas y check-ins de actividad (disciplina, duración, RPE y etiquetas) que el usuario decide anotar.</li>
+    <li><strong>Preferencias de la app:</strong> unidad de peso, tema, duración y sonido del descanso, etapa de interfaz, avisos y decisiones de configuración.</li>
+    <li><strong>Perfil derivado:</strong> nivel de experiencia y ajustes de progresión calculados localmente a partir del historial. Son estimaciones informativas, no diagnósticos ni decisiones con efectos jurídicos.</li>
+  </ul>
+  <p>No se solicitan ni se tratan datos de geolocalización, cámara, micrófono, contactos, agenda, SMS, llamadas, almacenamiento externo ni identificadores publicitarios. La app no accede a plataformas externas de salud ni a datos médicos.</p>
+  <p><strong>Estos datos no salen del dispositivo salvo acción expresa del usuario</strong> (exportación, copia de seguridad, compartir una imagen o envío voluntario por correo). El titular no los recibe en ninguno de esos flujos salvo que el propio usuario se los envíe por un canal externo.</p>
+
+  <h3>4. Base jurídica del tratamiento</h3>
+  <ul>
+    <li><strong>Datos almacenados y tratados en el dispositivo:</strong> el usuario conserva el control exclusivo de sus datos. El titular no los recibe ni determina sus fines, por lo que no realiza un tratamiento propio de esos datos en servidores ni los comunica a terceros.</li>
+    <li><strong>Comunicaciones voluntarias al titular</strong> (por ejemplo, un correo a <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a> para soporte o para ejercer derechos): la base jurídica es el <strong>consentimiento del interesado</strong> (artículo 6.1.a del RGPD). Si el usuario decide incluir datos de salud en esa comunicación, la base para tratarlos es su <strong>consentimiento explícito</strong> (artículo 9.2.a del RGPD). Estos datos se usan solo para atender la consulta y se conservan durante el tiempo necesario para resolverla y cumplir obligaciones legales.</li>
+    <li><strong>Permisos opcionales:</strong> las notificaciones se solicitan en tiempo de ejecución y se basan en el consentimiento del usuario, que puede denegarlas o revocarlas sin afectar al resto de la app.</li>
+  </ul>
+  <p>No se realiza elaboración de perfiles con fines publicitarios ni decisiones automatizadas que produzcan efectos jurídicos sobre el usuario.</p>
+
+  <h3>5. Ausencia de recopilación, compartición, analítica y publicidad</h3>
+  <p>Recyo <strong>no recopila datos en servidores</strong>, <strong>no comparte datos con terceros</strong>, <strong>no vende datos</strong> y <strong>no utiliza</strong>:</p>
+  <ul>
+    <li>herramientas de analítica o medición de terceros;</li>
+    <li>redes publicitarias, rastreadores, píxeles o identificadores de publicidad;</li>
+    <li>servicios externos de crash reporting o telemetría remota;</li>
+    <li>servicios de inicio de sesión social, correo o almacenamiento en la nube.</li>
+  </ul>
+  <p>Las librerías de código abierto que utiliza la app (almacenamiento local, tareas programadas, componentes de interfaz y gráficos) se ejecutan localmente y no transmiten datos por sí mismas en Recyo. La app no muestra anuncios.</p>
+
+  <h3>6. Permisos del sistema Android y finalidad</h3>
+  <p>La tabla refleja los permisos que aparecen realmente en el APK/AAB de Recyo (manifiesto fusionado). <strong>No se declara <code>INTERNET</code></strong> ni permisos de ubicación, cámara, micrófono, contactos, almacenamiento externo o salud.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Permiso</th><th>Tipo</th><th>Finalidad</th><th>¿Obligatorio?</th></tr></thead>
+    <tbody>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>En tiempo de ejecución (Android 13+)</td><td>Aviso de fin del descanso y recordatorio del resumen mensual.</td><td><strong>Opcional</strong>: puedes denegarlo o revocarlo; la app sigue funcionando sin avisos.</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>Normal</td><td>Respuesta háptica del cronómetro de descanso y de acciones de la app.</td><td>Necesario para la vibración; se puede desactivar en los ajustes de la app o del sistema.</td></tr>
+      <tr><td><code>WAKE_LOCK</code></td><td>Normal</td><td>Mantener la CPU despierta durante el descanso para que suene el aviso. Se acota en el tiempo y se libera al terminar.</td><td>Necesario para el cronómetro de descanso con la pantalla apagada.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE</code></td><td>Normal</td><td>Mantener vivo el entrenamiento en curso (notificación persistente y cronómetro) cuando la app pasa a segundo plano.</td><td>Se activa solo durante una sesión o un descanso activo.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Normal</td><td>Subtipo <code>workout_tracking</code> del servicio en primer plano. No existe una categoría estándar que cubra un entrenamiento activo continuo.</td><td>Se activa con el servicio anterior.</td></tr>
+      <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Normal (heredado de AndroidX WorkManager)</td><td>Requisito interno de WorkManager al programar trabajos locales. La app no realiza peticiones de red ni declara <code>INTERNET</code>.</td><td>Interno; no se solicita al usuario.</td></tr>
+      <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Normal (heredado de AndroidX WorkManager)</td><td>Reprogramar trabajos locales pendientes (recordatorio mensual y refresco del widget) tras reiniciar el dispositivo.</td><td>Interno; no se solicita al usuario.</td></tr>
+      <tr><td><code>com.recyo.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Permiso de firma generado por AndroidX Core</td><td>Proteger receptores dinámicos internos de la app.</td><td>Interno; no se solicita ni se concede al usuario.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Recyo <strong>no usa</strong> <code>FOREGROUND_SERVICE_HEALTH</code> ni permisos de plataformas externas de salud. El servicio en primer plano se detiene al finalizar o descartar la sesión.</p>
+
+  <h3>7. Copias de seguridad, cifrado y exportaciones iniciadas por el usuario</h3>
+  <p>Todas las operaciones siguientes las inicia el usuario y se ejecutan en el dispositivo:</p>
+  <ul>
+    <li><strong>Copia manual <code>.zip</code>:</strong> incluye la base de datos (<code>recyo_database</code>) y los ficheros de preferencias DataStore. El usuario puede protegerla con una contraseña; en ese caso se cifra con <strong>AES-256-GCM</strong> y una clave derivada de la contraseña mediante <strong>PBKDF2-HMAC-SHA256</strong> (210.000 iteraciones, salt y nonce aleatorios). La contraseña no se almacena en la app ni se envía a ningún sitio. <strong>Si se olvida, el titular no puede recuperarla ni descifrar la copia.</strong> Sin contraseña, el ZIP es legible por cualquier persona que tenga el archivo.</li>
+    <li><strong>Exportaciones CSV y Markdown:</strong> el historial se genera en la caché privada de la app y se comparte o guarda mediante el selector nativo de Android (<code>Intent.createChooser</code> y <code>FileProvider</code>). Recyo no genera JSON ni ICS en esta versión.</li>
+    <li><strong>Importación CSV:</strong> el usuario elige un archivo de registro de entrenamiento con el selector de documentos del sistema (SAF). El CSV se procesa localmente y nunca se sube a un servidor.</li>
+    <li><strong>Restauración de copias:</strong> el usuario elige el archivo <code>.zip</code>; si está cifrado, introduce la contraseña en la app.</li>
+  </ul>
+  <p>Los ficheros exportados quedan <strong>fuera del control de Recyo</strong> una vez guardados o compartidos: el usuario es responsable de custodiarlos, elegir el destino y borrarlos. Recyo limpia los ficheros temporales de su caché al arrancar, pero no puede borrar copias guardadas en otros servicios o dispositivos.</p>
+
+  <h3>8. Conservación, almacenamiento y seguridad</h3>
+  <p>Los datos permanecen en el almacenamiento privado de la app hasta que el usuario los borra. No existe plazo de conservación impuesto por el titular porque este no recibe los datos.</p>
+  <p>Medidas de seguridad:</p>
+  <ul>
+    <li>aislamiento de la app (sandbox de Android) y cifrado del almacenamiento del dispositivo cuando el sistema lo tiene activado;</li>
+    <li>ausencia de permiso de red, lo que reduce la superficie de ataque;</li>
+    <li>cifrado opcional y autenticado de las copias (AES-256-GCM);</li>
+    <li>verificación de integridad de las copias y límites de tamaño en la importación;</li>
+    <li>registro de errores <strong>solo en el log local</strong> del dispositivo; las compilaciones de producción retiran los mensajes de depuración y no se envían informes de fallos a ningún servidor.</li>
+  </ul>
+  <p>El usuario debe proteger su dispositivo (bloqueo de pantalla, cifrado y copia de seguridad del sistema si lo desea) y custodiar sus exportaciones y contraseñas.</p>
+
+  <h3>9. Destinatarios, transferencias internacionales y servicios del sistema</h3>
+  <p>El titular <strong>no comunica datos a destinatarios</strong> ni realiza transferencias internacionales de datos. No hay encargados del tratamiento que reciban datos del usuario por el uso normal de Recyo.</p>
+  <p>Google Play y el sistema operativo Android son servicios independientes: la distribución de la app y la gestión de la cuenta de la tienda se rigen por las políticas de Google. Si el usuario activa la transferencia entre dispositivos del sistema operativo, Android puede copiar directamente la base de datos y las preferencias de Recyo al nuevo dispositivo; esa operación la controla el sistema y no pasa por servidores de Recyo. La copia automática en la nube está desactivada en la app (<code>allowBackup="false"</code>).</p>
+
+  <h3>10. Derechos del usuario</h3>
+  <p>El usuario puede ejercer sus derechos de <strong>acceso, rectificación, supresión, limitación, portabilidad y oposición</strong>, así como retirar su consentimiento cuando proceda, escribiendo a <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a>.</p>
+  <p>Como los datos están solo en su dispositivo, la forma más rápida de ejercer el acceso, la portabilidad o la supresión es usar las herramientas de la app:</p>
+  <ul>
+    <li><strong>Acceso y portabilidad:</strong> exportar el historial (CSV o Markdown) y la copia <code>.zip</code>.</li>
+    <li><strong>Supresión:</strong> <strong>Ajustes → Datos y copias → Restablecer todos los datos</strong> o desinstalar la app.</li>
+    <li><strong>Rectificación:</strong> editar las series, el diario o los ajustes en la app.</li>
+  </ul>
+  <p>Si el usuario ha enviado datos al titular por correo, puede solicitar su acceso, rectificación o supresión por ese mismo canal. El titular responderá en el plazo máximo de un mes (artículo 12.3 del RGPD), prorrogable cuando la complejidad lo justifique. También puede presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, C/ Jorge Juan 6, 28001 Madrid, o en <a href="https://www.aepd.es">www.aepd.es</a>, o ante la autoridad de control de su país.</p>
+  <p>No se ha designado un Delegado de Protección de Datos por no ser obligatorio; la dirección de contacto anterior atiende cualquier cuestión de privacidad.</p>
+
+  <h3>11. Menores de edad</h3>
+  <p>Recyo no está dirigida a menores de 13 años y no recopila conscientemente datos de menores. En España, conforme al artículo 7 de la LOPDGDD, el tratamiento basado en el consentimiento de un menor solo es válido a partir de los 14 años; los menores de 14 deben contar con la autorización de sus padres o tutores legales para usar servicios de la sociedad de la información. Si eres menor de 14 años, no uses Recyo sin esa autorización. Si el titular recibe una comunicación de un menor sin autorización, la eliminará.</p>
+
+  <h3>12. Salud, bienestar y política de Google Play</h3>
+  <p>Recyo es una herramienta de <strong>registro de entrenamiento y bienestar</strong>. <strong>No es un dispositivo médico</strong>, no diagnostica, no trata ni previene enfermedades y no sustituye el consejo de un profesional sanitario. Las estimaciones de 1RM, las sugerencias de sobrecarga y los indicadores de recuperación son cálculos informativos basados en los datos introducidos por el usuario.</p>
+  <p>Recyo se compromete con la política de datos de usuario y de aplicaciones de salud de Google Play: los datos de salud y bienestar son aportados por el usuario, no se venden, no se comparten con terceros y no se usan para publicidad. No se integra con plataformas externas de salud.</p>
+
+  <h3>13. Cambios en esta política</h3>
+  <p>El titular puede actualizar esta política para reflejar cambios legales o funcionales. La fecha de «última actualización» se modificará y la nueva versión se publicará en la misma URL. Los cambios sustanciales se comunicarán en la ficha de Google Play o dentro de la app cuando sea necesario.</p>
+
+  <h3>14. Contacto</h3>
+  <p>Para cualquier consulta, solicitud de derechos o aclaración sobre esta política:<br>
+  <strong>Alejandro Córcoles Roldán</strong><br>
+  Correo: <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en">
+  <h2>English</h2>
+
+  <h3>1. Who is the controller and what is Recyo</h3>
+  <p>Recyo is an Android app for logging and analysing strength training and wellness, published on Google Play under the package <code>com.recyo.app</code>. Its owner is <strong>Alejandro Córcoles Roldán</strong>, based in Spain, contact email <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a>.</p>
+  <p>This policy applies to the Recyo app and is governed by Regulation (EU) 2016/679 (GDPR), Spanish Organic Law 3/2018 on Data Protection and the guarantee of digital rights (LOPDGDD) and Google Play's User Data and Health Apps policies. It does not apply to third-party websites, apps or services the user may open from the device (for example, a browser or the app store), which are governed by their own policies.</p>
+
+  <h3>2. Privacy by design: a 100% local, offline architecture</h3>
+  <p>Recyo runs <strong>entirely on the device</strong>. The app:</p>
+  <ul>
+    <li><strong>Does not declare the <code>android.permission.INTERNET</code> permission</strong> in its manifest. Without it, Android prevents the app from opening network connections.</li>
+    <li><strong>Has no first-party servers</strong> and does not use third-party servers to receive, store or process user data.</li>
+    <li><strong>Creates no accounts</strong> and requires no sign-up, login or identification.</li>
+    <li><strong>Includes no analytics, advertising, telemetry or crash-reporting SDKs</strong> that send information to external servers.</li>
+  </ul>
+  <p>The data the user enters is stored in the app's private storage on the device (Room database <code>recyo_database</code> and DataStore preferences). <strong>The owner does not receive, access or inspect that data.</strong> No data is transferred to the owner or to third parties through normal app operation.</p>
+
+  <h3>3. Data processed locally on the device</h3>
+  <p>Recyo processes only the data the user enters or generates while using the app, and does so locally:</p>
+  <ul>
+    <li><strong>Workout data:</strong> routines, routine days, exercises, sessions, sets (weight, reps, duration, distance), set type (working or warm-up), RIR (reps in reserve), bodyweight and assistance when logged, personal records, plans and their evolution.</li>
+    <li><strong>Wellness and recovery data (special category of health data):</strong> sleep hours and quality, energy, stress, soreness and activity check-ins (discipline, duration, RPE and tags) that the user chooses to record.</li>
+    <li><strong>App preferences:</strong> weight unit, theme, rest-timer duration and sound, interface stage, reminders and configuration choices.</li>
+    <li><strong>Derived profile:</strong> experience level and progression adjustments calculated locally from history. These are informational estimates, not diagnoses or legally significant decisions.</li>
+  </ul>
+  <p>No location, camera, microphone, contacts, calendar, SMS, calls, external storage or advertising identifiers are requested or processed. The app does not access external health platforms or medical data.</p>
+  <p><strong>This data does not leave the device except through an explicit user action</strong> (export, backup, sharing an image or voluntarily sending it by email). The owner does not receive it in any of those flows unless the user sends it through an external channel.</p>
+
+  <h3>4. Legal basis</h3>
+  <ul>
+    <li><strong>Data stored and processed on the device:</strong> the user retains exclusive control of their data. The owner does not receive it or determine its purposes, so the owner does not carry out its own server-side processing or disclose it to third parties.</li>
+    <li><strong>Voluntary communications to the owner</strong> (for example, an email to <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a> for support or to exercise rights): the legal basis is the <strong>data subject's consent</strong> (Article 6(1)(a) GDPR). If the user chooses to include health data in that communication, the basis is their <strong>explicit consent</strong> (Article 9(2)(a) GDPR). That data is used only to handle the request and kept for as long as necessary to resolve it and comply with legal obligations.</li>
+    <li><strong>Optional permissions:</strong> notifications are requested at runtime and rely on the user's consent, which can be denied or revoked without affecting the rest of the app.</li>
+  </ul>
+  <p>No advertising profiling or automated decisions with legal effects are carried out.</p>
+
+  <h3>5. No collection, sharing, analytics or advertising</h3>
+  <p>Recyo <strong>does not collect data on servers</strong>, <strong>does not share data with third parties</strong>, <strong>does not sell data</strong> and <strong>does not use</strong>:</p>
+  <ul>
+    <li>third-party analytics or measurement tools;</li>
+    <li>ad networks, trackers, pixels or advertising identifiers;</li>
+    <li>external crash-reporting or telemetry services;</li>
+    <li>social login, email or cloud-storage services.</li>
+  </ul>
+  <p>The open-source libraries used by the app (local storage, scheduled jobs, UI and chart components) run locally and do not transmit data on their own in Recyo. The app shows no ads.</p>
+
+  <h3>6. Android system permissions and purpose</h3>
+  <p>The table reflects the permissions actually present in Recyo's APK/AAB (merged manifest). <strong><code>INTERNET</code> is not declared</strong>, nor are location, camera, microphone, contacts, external storage or health permissions.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Permission</th><th>Type</th><th>Purpose</th><th>Mandatory?</th></tr></thead>
+    <tbody>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Runtime (Android 13+)</td><td>Rest-timer end alert and monthly recap reminder.</td><td><strong>Optional</strong>: you may deny or revoke it; the app still works without notifications.</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>Normal</td><td>Haptic feedback for the rest timer and app actions.</td><td>Needed for vibration; can be disabled in app or system settings.</td></tr>
+      <tr><td><code>WAKE_LOCK</code></td><td>Normal</td><td>Keep the CPU awake during rest so the alert fires. Time-capped and released afterwards.</td><td>Needed for the rest timer with the screen off.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE</code></td><td>Normal</td><td>Keep the ongoing workout alive (persistent notification and timer) while the app is in the background.</td><td>Only active during a session or active rest.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Normal</td><td>Subtype <code>workout_tracking</code> for the foreground service. No standard category covers an ongoing workout.</td><td>Active with the service above.</td></tr>
+      <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Normal (inherited from AndroidX WorkManager)</td><td>Internal WorkManager requirement when scheduling local jobs. The app makes no network requests and does not declare <code>INTERNET</code>.</td><td>Internal; not requested from the user.</td></tr>
+      <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Normal (inherited from AndroidX WorkManager)</td><td>Reschedule pending local jobs (monthly reminder and widget refresh) after a device reboot.</td><td>Internal; not requested from the user.</td></tr>
+      <tr><td><code>com.recyo.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Signature permission generated by AndroidX Core</td><td>Protect the app's internal dynamic receivers.</td><td>Internal; not requested or granted to the user.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Recyo <strong>does not use</strong> <code>FOREGROUND_SERVICE_HEALTH</code> or permissions from external health platforms. The foreground service stops when the session is finished or discarded.</p>
+
+  <h3>7. User-initiated backups, encryption and exports</h3>
+  <p>All of the following operations are started by the user and run on the device:</p>
+  <ul>
+    <li><strong>Manual <code>.zip</code> backup:</strong> includes the database (<code>recyo_database</code>) and DataStore preference files. The user may protect it with a password; in that case it is encrypted with <strong>AES-256-GCM</strong> and a key derived from the password using <strong>PBKDF2-HMAC-SHA256</strong> (210,000 iterations, random salt and nonce). The password is not stored in the app or sent anywhere. <strong>If forgotten, the owner cannot recover it or decrypt the backup.</strong> Without a password, the ZIP can be read by anyone who has the file.</li>
+    <li><strong>CSV and Markdown exports:</strong> history is generated in the app's private cache and shared or saved through the native Android chooser (<code>Intent.createChooser</code> and <code>FileProvider</code>). Recyo does not generate JSON or ICS in this version.</li>
+    <li><strong>CSV import:</strong> the user picks a workout-log file with the system document picker (SAF). The CSV is processed locally and never uploaded to a server.</li>
+    <li><strong>Backup restore:</strong> the user picks the <code>.zip</code> file; if encrypted, they enter the password in the app.</li>
+  </ul>
+  <p>Exported files are <strong>outside Recyo's control</strong> once saved or shared: the user is responsible for safeguarding them, choosing the destination and deleting them. Recyo cleans temporary files from its cache at startup but cannot delete copies saved to other services or devices.</p>
+
+  <h3>8. Retention, storage and security</h3>
+  <p>Data remains in the app's private storage until the user deletes it. There is no retention period imposed by the owner because the owner does not receive the data.</p>
+  <p>Security measures:</p>
+  <ul>
+    <li>Android app sandbox and device storage encryption when enabled by the system;</li>
+    <li>no network permission, reducing the attack surface;</li>
+    <li>optional authenticated backup encryption (AES-256-GCM);</li>
+    <li>backup integrity checks and size limits on import;</li>
+    <li>errors logged <strong>only to the device's local log</strong>; production builds strip debug messages and no crash reports are sent to any server.</li>
+  </ul>
+  <p>The user should protect the device (screen lock, encryption and system backup if desired) and safeguard exports and passwords.</p>
+
+  <h3>9. Recipients, international transfers and system services</h3>
+  <p>The owner <strong>does not disclose data to recipients</strong> and does not carry out international data transfers. No processors receive user data through normal use of Recyo.</p>
+  <p>Google Play and the Android operating system are independent services: app distribution and store account management are governed by Google's policies. If the user enables the operating system's device-to-device transfer, Android may copy Recyo's database and preferences directly to the new device; that operation is controlled by the system and does not go through Recyo servers. Automatic cloud backup is disabled in the app (<code>allowBackup="false"</code>).</p>
+
+  <h3>10. User rights</h3>
+  <p>The user may exercise their rights of <strong>access, rectification, erasure, restriction, portability and objection</strong>, and withdraw consent where applicable, by writing to <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a>.</p>
+  <p>Because the data is only on the user's device, the fastest way to exercise access, portability or erasure is to use the app's tools:</p>
+  <ul>
+    <li><strong>Access and portability:</strong> export history (CSV or Markdown) and the <code>.zip</code> backup.</li>
+    <li><strong>Erasure:</strong> <strong>Settings → Data and backups → Reset all data</strong> or uninstall the app.</li>
+    <li><strong>Rectification:</strong> edit sets, journal or settings in the app.</li>
+  </ul>
+  <p>If the user has sent data to the owner by email, they may request access, rectification or erasure through the same channel. The owner will reply within one month (Article 12(3) GDPR), extendable where complexity justifies it. The user may also lodge a complaint with the <strong>Spanish Data Protection Agency (AEPD)</strong>, C/ Jorge Juan 6, 28001 Madrid, or at <a href="https://www.aepd.es">www.aepd.es</a>, or with the supervisory authority of their country.</p>
+  <p>No Data Protection Officer has been appointed because it is not mandatory; the contact address above handles any privacy question.</p>
+
+  <h3>11. Minors</h3>
+  <p>Recyo is not directed to children under 13 and does not knowingly collect data from children. In Spain, under Article 7 of the LOPDGDD, consent-based processing of a minor's data is only valid from the age of 14; children under 14 must have authorisation from their parents or legal guardians to use information society services. If you are under 14, do not use Recyo without that authorisation. If the owner receives a communication from a minor without authorisation, it will be deleted.</p>
+
+  <h3>12. Health, wellness and Google Play policy</h3>
+  <p>Recyo is a <strong>workout and wellness logging tool</strong>. <strong>It is not a medical device</strong>, does not diagnose, treat or prevent disease and is not a substitute for advice from a healthcare professional. 1RM estimates, overload suggestions and recovery indicators are informational calculations based on the data entered by the user.</p>
+  <p>Recyo complies with Google Play's User Data and Health Apps policies: health and wellness data is provided by the user, is not sold, is not shared with third parties and is not used for advertising. It does not integrate with external health platforms.</p>
+
+  <h3>13. Changes to this policy</h3>
+  <p>The owner may update this policy to reflect legal or functional changes. The "last updated" date will be changed and the new version will be published at the same URL. Material changes will be communicated on the Google Play listing or in the app where necessary.</p>
+
+  <h3>14. Contact</h3>
+  <p>For any question, rights request or clarification about this policy:<br>
+  <strong>Alejandro Córcoles Roldán</strong><br>
+  Email: <a href="mailto:alejandro.corcoles.dev@gmail.com">alejandro.corcoles.dev@gmail.com</a></p>
+</section>
+</main>
+
+<footer>
+  <p>Recyo · <code>com.recyo.app</code> · Política de privacidad / Privacy policy · Última actualización / Last updated: 14 de diciembre de 2026 / 14 December 2026</p>
+</footer>
+</body>
+</html>
